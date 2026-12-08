@@ -1,0 +1,24 @@
+#heading1{
+    color: #ffff00;
+}
+#heading2{
+    color: blue;
+}
+p{
+    color:rgb(40, 55, 18);
+}
+button{
+    color: brown;
+}
+body{
+    background-color: rgb(189, 137, 69);
+}
+button{
+    background-color:darkkhaki ;
+}
+body{
+    background-color: #ffff00;
+}
+.myClass{
+    color: brown;
+}
